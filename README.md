@@ -4,7 +4,7 @@ Projet de traitement numérique d'images : segmentation des poumons sur le jeu *
 County CXR Set**, avec un baseline classique (**Otsu + morphologie**) puis un petit
 **U-Net** (PyTorch), évalués par **Dice** et **IoU**.
 
-**Membres (à compléter)** : Nom Prénom 1 · Nom Prénom 2 — **Cours / groupe** : à compléter
+**Membres** : Mohamed Biddi · Hajar Raho — **Cours / groupe** : à compléter
 
 ## Résultats (test, 21 images)
 
