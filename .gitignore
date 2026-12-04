@@ -1,0 +1,29 @@
+# Données brutes : jamais versionnées (téléchargées depuis la source NLM).
+data/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Poids de modèles lourds (on garde seulement le petit U-Net final, < 5 Mo)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+!results/unet_best.pt
+
+# Divers systèmes / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,15 @@
+# Dépendances du projet (versions testées sur Python 3.11, CPU)
+# Installation : pip install -r requirements.txt
+#
+# Pour un poste sans GPU, les roues CPU de PyTorch sont plus légères :
+#   pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+
+numpy==2.4.6
+opencv-python-headless==5.1.0.95
+matplotlib==3.11.2
+scikit-image==0.26.0
+scikit-learn==1.9.1
+torch==2.15.0
+torchvision==0.29.2
+pandas==3.1.2
+jupyter==1.1.1
