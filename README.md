@@ -30,7 +30,7 @@ bleu = faux négatif. Autres figures dans [`results/`](results/).*
 Prérequis : Python 3.11+, pip, git.
 
 ```bash
-git clone https://github.com/VOTRE_COMPTE/lung-segmentation.git   # à compléter
+git clone https://github.com/InfoRipper99/segmentation-poumons-unet.git
 cd lung-segmentation
 python3.11 -m venv .venv
 source .venv/bin/activate
@@ -127,7 +127,7 @@ lung-segmentation/
 
 - Jeu de données : <https://data.lhncbc.nlm.nih.gov/public/Tuberculosis-Chest-X-ray-Datasets/Montgomery-County-CXR-Set/>
 - Téléchargement utilisé : <https://openi.nlm.nih.gov/imgs/collections/NLM-MontgomeryCXRSet.zip>
-- Dépôt GitHub : `https://github.com/VOTRE_COMPTE/lung-segmentation` *(à compléter)*
+- Dépôt GitHub : <https://github.com/InfoRipper99/segmentation-poumons-unet>
 - Notebook Colab : <https://colab.research.google.com/drive/1_ySwrPiVoD4hDjyD-EPOXkawFOOi4D9_>
 
 ## Remarque
